@@ -1,8 +1,17 @@
-The FCC has designated quite a few experimental bands. Some of these authorizations are buried and not well known.
+The FCC has designated quite a few experimental bands. Some of these authorizations are buried and not well known. Most all of these bands allow operation of home built equipment.
 
 <table>
-<tr><td>Frequencies</td><td>Band Name</td><td>Wavelength</td><td>Authorization Required</td><td>Description</td><td>FCC Link</td></tr>
+<tr><td>Frequencies</td><td>Band Name</td><td>Wavelength</td><td>Description</td><td>FCC Link</td></tr>
 
-<tr><td>0-9 KHz</td><td>Dreamer's Band</td><td>&gt; 33km</td><td>No</td><td>A transatlantic contact was recorded of over 3840 miles in 2014</td><td>TBD</td></tr>
+<tr><td>0-9 KHz</td><td>Dreamer's Band</td><td>&gt; 33km</td><td>A transatlantic contact was recorded of over 3840 miles in 2014</td><td>TBD</td></tr>
+
+<tr><td>160-190 KHz</td><td>LowFER or Lost Band</td><td>1750 Meters</td><td>1 Watt permitted into 15 meter antenna</td><td>TBD</td></tr>
+
+<tr><td>510-1705 KHz</td><td>MidFER or AM Broadcast</td><td>300 Meters</td><td>0.1 Watt permitted in 3 meter antenna</td><td>TBD</td></tr>
+
+<tr><td>13.553-13.567 MHz</td><td>HiFER or ISM</td><td>22 Meter</td><td></td><td>TBD</td></tr>
+
+<tr><td>49.82-49.90 MHz</td><td>49er Band</td><td>6 Meter</td><td>100mW device power + 1 meter antenna</td><td>15.235</td></tr>
+
 
 </table>
