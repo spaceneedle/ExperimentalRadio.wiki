@@ -4,7 +4,7 @@ We will take a look at the various free unlicensed experimental bands, the rules
 
 Experimental Band List
 
-[LowFER Circuit and Sketch Example|LowFER Circuit and Sketch Example]
+[[LowFER Circuit and Sketch Example]]
 
 MidFER Circuit and Sketch Example
 
