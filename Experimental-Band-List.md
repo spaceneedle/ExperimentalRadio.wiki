@@ -9,7 +9,7 @@ The FCC has designated quite a few experimental bands. Some of these authorizati
 
 <tr><td>510-1705 KHz</td><td>MidFER or AM Broadcast</td><td>300 Meter</td><td>0.1 Watt permitted in 3 meter antenna</td><td>TBD</td></tr>
 
-<tr><td>13.553-13.567 MHz</td><td>HiFER or ISM</td><td>22 Meter</td><td></td><td>TBD</td></tr>
+<tr><td>13.553-13.567 MHz</td><td>HiFER or ISM</td><td>22 Meter</td><td></td><td>15.225</td></tr>
 
 <tr><td>49.82-49.90 MHz</td><td>49er Band</td><td>6 Meter</td><td>100mW device power + 1 meter antenna</td><td><a href="http://www.qsl.net/49mhz/reference/fcc/Part1.txt">15.235</a></td></tr>
 
