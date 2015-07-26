@@ -38,12 +38,16 @@ Suggested Crystal Oscillators:
 <tr><td>10 Meter</td><td>28.636 MHz</td><td><a href="http://www.digikey.com/scripts/DkSearch/dksus.dll?Detail&itemSeq=176700027">SER-1820-ND</a> </td><td>$2.21</td></tr>
 </table>
 
+Programmable Oscillators (you get your exact frequency, but pushes us over the $5 mark!). You may want to find something with a large tin can and a heat sync if you plan on driving a lot of power through it:
+
+[Through-hole Programmable Oscillators] (http://www.digikey.com/product-search/en?pv69=80&FV=fff4000d%2Cfff8004f%2C2dc17da&mnonly=0&newproducts=0&ColumnSort=0&page=1&quantity=0&ptm=0&fid=0&pageSize=500)
+
+
 Surface Mount Crystal Oscillators (If your soldering skills are good enough for dead bugging them!)
 
 <table>
 <tr><td>Band</td><td>Frequency</td><td>Digikey Part Number</td><td>Cost</td></tr>
 <tr><td>HiFER</td><td>13.56 MHz</td><td><a href="http://www.digikey.com/scripts/DkSearch/dksus.dll?Detail&itemSeq=176716926">SER3993CT-ND</a></td><td>$1.27</td></tr>
 </table>
-
 
 
