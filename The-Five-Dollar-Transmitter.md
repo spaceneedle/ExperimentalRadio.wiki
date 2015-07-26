@@ -36,4 +36,12 @@ Suggested Crystal Oscillators:
 <tr><td>10 Meter</td><td>28.636 MHz</td><td><a href="http://www.digikey.com/scripts/DkSearch/dksus.dll?Detail&itemSeq=176700027">SER-1820-ND</a> </td><td>$2.21</td></tr>
 </table>
 
+Surface Mount Crystal Oscillators (If your soldering skills are good enough for dead bugging them!)
+
+<table>
+<tr><td>Band</td><td>Frequency</td><td>Digikey Part Number</td><td>Cost</td></tr>
+<tr><td>HiFER</td><td>13.56 MHz</td><td><a href="http://www.digikey.com/scripts/DkSearch/dksus.dll?Detail&itemSeq=176716926">SER3993CT-ND</a></td><td>$1.27</td></tr>
+</table>
+
+
 
