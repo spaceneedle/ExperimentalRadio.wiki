@@ -5,7 +5,7 @@ The FCC has designated quite a few experimental bands. Some of these authorizati
 
 <tr><td>0-9 KHz</td><td>Dreamer's Band</td><td>&gt; 33km</td><td>A transatlantic contact was recorded of over 3840 miles in 2014</td><td>TBD</td></tr>
 
-<tr><td>160-190 KHz</td><td>LowFER or Lost Band</td><td>1750 Meter</td><td>1 Watt permitted into 15 meter antenna</td><td>TBD</td></tr>
+<tr><td>160-190 KHz</td><td>LowFER or Lost Band</td><td>1750 Meter</td><td>1 Watt permitted into 15 meter antenna</td><td>15.217</td></tr>
 
 <tr><td>510-1705 KHz</td><td>MedFER or AM Broadcast</td><td>300 Meter</td><td>0.1 Watt permitted in 3 meter antenna</td><td>TBD</td></tr>
 
