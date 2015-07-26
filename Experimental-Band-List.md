@@ -11,6 +11,8 @@ The FCC has designated quite a few experimental bands. Some of these authorizati
 
 <tr><td>13.553-13.567 MHz</td><td>HiFER or ISM</td><td>22 Meter</td><td>field strength limit of 10,000 uV (10 mV) per meter at 30 meters from the antenna. In practice this works out to 1.8 mW transmitter output power into a 1/2 wave dipole, or 3 mW into an isotropic (0 dBi) radiator. </td><td>15.225</td></tr>
 
+<tr><td>26.960-27.280 MHz</td><td>27MHz Band</td><td>11 Meter</td><td>10,000 uV meter @ 3 meter</td><td>15.227</td></tr>
+
 <tr><td>49.82-49.90 MHz</td><td>49er Band</td><td>6 Meter</td><td>100mW device power + 1 meter antenna</td><td><a href="http://www.qsl.net/49mhz/reference/fcc/Part1.txt">15.235</a></td></tr>
 
 
