@@ -1,0 +1,1 @@
+The MedFER band allows for 100mW into a 3 meter antenna. 
