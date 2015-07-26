@@ -4,6 +4,8 @@ There is also a Chebyshev Pi LC Low Pass Filter which will eliminate any harmoni
 
 ![5 Dollar Transmitter](https://raw.githubusercontent.com/spaceneedle/ExperimentalRadio/master/FiveDollarTransmitter.png)
 
+This radio can either be driven with a simple button (as pictured) or the crystal can be powered directly from an Arduino GPIO pin for CW (You may want to throw in some current limiting).
+
 Lets go over this circuit to understand how to operate the radio.
 
 R1 and R2 function as a voltage divider. In licensed bands, you can completely ignore this and connect the power directly to the press button shown in this circuit. If you are operating in MedFER, HiFER, 49er or other bands, I advise you to be very careful. Powering a crystal oscillator directly can produce a surprising amount of power. By using the voltage divider, we can lower its input voltage. You can do this by trial and error until find the right values by measuring the power output with a power meter. 
