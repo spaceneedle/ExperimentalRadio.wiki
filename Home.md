@@ -6,7 +6,7 @@ We will take a look at the various free unlicensed experimental bands, the rules
 
 [[LowFER Circuit and Sketch Example]]
 
-[[MidFER Circuit and Sketch Example]]
+[[MedFER Circuit and Sketch Example]]
 
 [[HiFER Circuit and Sketch Example]]
 
