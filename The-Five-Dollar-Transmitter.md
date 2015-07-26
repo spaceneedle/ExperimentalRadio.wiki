@@ -21,7 +21,8 @@ Here are some values to help you get started on common unlicensed and amateur ra
 
 <tr><td>160-190 KHz</td><td>197.980 KHz</td><td>39 uH</td><td>10000 pF</td><td>10000 pF</td></tr>
 <tr><td>1000 KHz-1600 KHz</td><td>1600 KHz</td><td>4.7 uH</td><td>1200 pF</td><td>1200 pF</td></tr>
-<tr><td>20 Meter</td><td>20 MHz</td><td>390 nH</td><td>100 pF</td><td>100 pF</td></tr>
+<tr><td>1600 KHz-1710 KHz</td><td>1979 KHz</td><td>3.9 uH</td><td>1000 pF</td><td>1000 pF</td></tr>
+<tr><td>HiFER, 20 Meter</td><td>20 MHz</td><td>390 nH</td><td>100 pF</td><td>100 pF</td></tr>
 <tr><td>10 Meter</td><td>35 MHz</td><td>220 nH</td><td>56 pF</td><Td>56 pF</td></tr>
 </table>
 
