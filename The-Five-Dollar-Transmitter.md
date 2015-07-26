@@ -8,3 +8,19 @@ Lets go over this circuit to understand how to operate the radio.
 
 R1 and R2 function as a voltage divider. In licensed bands, you can completely ignore this and connect the power directly to the press button shown in this circuit. If you are operating in MedFER, HiFER, 49er or other bands, I advise you to be very careful. Powering a crystal oscillator directly can produce a surprising amount of power. By using the voltage divider, we can lower its input voltage. You can do this by trial and error until find the right values by measuring the power output with a power meter. 
 
+XTAL1 is a crystal oscillator. [You can find these on Digikey here.](http://www.digikey.com/product-search/en/crystals-and-oscillators/oscillators/852334?k=crystal). Look for the through-hole variant as they are easier to work with. Crystal oscillators produce the exact frequency specified and are difficult to tune. 
+
+C1, L1, and C2 is the low pass filter. When you use a crystal oscillator (or PWM from an Arduino), a lot of harmonics are generated. These are almost always multiples of the initial frequency. For example, a 1MHz crystal will have harmonics on 2MHz, 3MHz, 4MHz, 5MHz, etc. Typically, higher harmonics become less and less pronounced. Our filter is not perfect, but it should keep you within legal requirements. 
+
+If you require more filtering, just add more inductors and capacitors to the chain using this handy calculator: [Chebyshev Pi LC Low Pass Filter Calculator] (http://www.calculatoredge.com/electronics/ch%20pi%20low%20pass.htm) You can also use the calculator for frequencies not specified. Sometimes exact components are not available, so you should carefully adjust your cutoff frequency and find the closest components. 
+
+Here are some values to help you get started on common unlicensed and amateur radio bands. All filter components have great availability on Digikey and are available as through-hole:
+
+<table>
+<tr><td>Suggested Usage</td><td>Cutoff Frequency</td><td>L1</td><td>C1</td><td>C2</td></tr>
+
+<tr><td>160-190 KHz</td><td>197.980 KHz</td><td>39 uH</td><td>10000 pF</td><td>10000 pF</td></tr>
+<tr><td>1000 KHz-1600 KHz</td><td>1600 KHz</td><td>4.7 uH</td><td>1200 pF</td><td>1200 pF</td></tr>
+<tr><td>20 Meter</td><td>20 MHz</td><td>390 nH</td><td>100 pF</td><td>100 pF</td></tr>
+<tr><td>28-29.999 MHz</td><td>35 MHz</td><td>220 nH</td><td>56 pF</td><Td>56 pF</td></tr>
+</table>
