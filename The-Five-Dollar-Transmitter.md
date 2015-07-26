@@ -29,10 +29,10 @@ Suggested Crystal Oscillators:
 
 <table>
 <tr><td>Band</td><td>Frequency</td><td>Digikey Part number</td><td>Cost</td></tr>
-<tr><td>MedFER</td><td>1544 KHz</td><td>[SER-1216-ND](http://www.digikey.com/scripts/DkSearch/dksus.dll?Detail&itemSeq=176715488&uq=635734592639684648)</td><td>$2.21</td></tr>
-<tr><td>MedFER</td><td>1228.8 KHz</td><td>[XC230-ND](http://www.digikey.com/scripts/DkSearch/dksus.dll?Detail&itemSeq=176715489&uq=635734592639684648)</td><td>$2.98</td></tr>
-<tr><td>20 Meter</td><td>14.318 MHz</td><td>[CTX752-ND](http://www.digikey.com/scripts/DkSearch/dksus.dll?Detail&itemSeq=176700030&uq=635734592639684648)</td><td>$2.07</td></tr>
-<tr><td>10 Meter</td><td>28.636 MHz</td><td>[SER1820-ND](http://www.digikey.com/scripts/DkSearch/dksus.dll?Detail&itemSeq=176700027&uq=635734592639684648)</td><td>$2.21</td></tr>
+<tr><td>MedFER</td><td>1544 KHz</td><td>[SER-1216-ND] (http://www.digikey.com/scripts/DkSearch/dksus.dll?Detail&itemSeq=176715488&uq=635734592639684648)</td><td>$2.21</td></tr>
+<tr><td>MedFER</td><td>1228.8 KHz</td><td>[XC230-ND] (http://www.digikey.com/scripts/DkSearch/dksus.dll?Detail&itemSeq=176715489&uq=635734592639684648)</td><td>$2.98</td></tr>
+<tr><td>20 Meter</td><td>14.318 MHz</td><td>[CTX752-ND] (http://www.digikey.com/scripts/DkSearch/dksus.dll?Detail&itemSeq=176700030&uq=635734592639684648)</td><td>$2.07</td></tr>
+<tr><td>10 Meter</td><td>28.636 MHz</td><td>[SER1820-ND] (http://www.digikey.com/scripts/DkSearch/dksus.dll?Detail&itemSeq=176700027&uq=635734592639684648)</td><td>$2.21</td></tr>
 </table>
 
 
