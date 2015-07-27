@@ -26,6 +26,7 @@ Here are some values to help you get started on common unlicensed and amateur ra
 <tr><td>1600 KHz-1710 KHz</td><td>1979 KHz</td><td>3.9 uH</td><td>1000 pF</td><td>1000 pF</td></tr>
 <tr><td>HiFER, 20 Meter</td><td>20 MHz</td><td>390 nH</td><td>100 pF</td><td>100 pF</td></tr>
 <tr><td>10 Meter</td><td>35 MHz</td><td>220 nH</td><td>56 pF</td><Td>56 pF</td></tr>
+<tr><td>49er</td><td>51.5 MHz</td><td>150 nH</td><td>39 pF</td><td>39 pF</td></tr>
 </table>
 
 Suggested Crystal Oscillators:
