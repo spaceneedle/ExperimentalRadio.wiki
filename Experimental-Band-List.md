@@ -17,7 +17,7 @@ The FCC has designated quite a few experimental bands. Some of these authorizati
 
 <tr><td>43.720-44.480 MHz</td><td>Unnamed</td><td>6 Meter</td><td>TBD</td><td>TBD</td></tr>
 <tr><td>46.610-46.970 MHz</td><td>Unnamed</td><td></td><td></td><td></td></tr>
-<tr><td>46.610-46.970 MHz</td><td>Unnamed</td><td></td><td></td><td></td></tr>
+<tr><td>48.760-49.770 MHz</td><td>Unnamed</td><td></td><td></td><td></td></tr>
 <tr><td>49.82-49.90 MHz</td><td>49er Band</td><td>6 Meter</td><td>100mW device power + 1 meter antenna</td><td><a href="http://www.qsl.net/49mhz/reference/fcc/Part1.txt">15.235</a></td></tr>
 
 <tr><td>433.050-434.790 MHz</td><td>433 ISM</td><td>70 cm</td><td>TBD</td><td>TBD</td></tr>
